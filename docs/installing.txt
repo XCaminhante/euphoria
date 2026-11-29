@@ -162,9 +162,9 @@ Euphoria may be installed using either a tarball source and binary archive ( ##.
 
 :http://openeuphoria.org/wiki/view/DownloadEuphoria.wc
 The distribution specific packages installs Euphoria in locations according to the filesystem location conventions of that particular distribution.
-To install this version, you must manually unarchive the tarball.  Then you can move the various files to locations in your filesystem. 
+To install this version, you must manually unarchive the tarball.  Then you can move the various files to locations in your filesystem.
 You might need to:
-* create an ##eu.cfg## file or 
+* create an ##eu.cfg## file or
 * set up ##EUINC##.  See the [[:include statement]].
 
 

@@ -13,9 +13,9 @@
 #if defined(_WIN32)
 #  include "pcre/config.h" /* cannot make it link w/o it */
 #endif
-#ifdef EMINGW
+//#ifdef EMINGW
 #  include "pcre/pcre_internal.h"
-#endif
+//#endif
 
 #include <ctype.h>
 #include <string.h>
@@ -137,10 +137,10 @@ object compile_pcre(object x, object flags) {
 		
 		regex->cleanup = (cleanup_ptr) rcp;
 		if( IS_ATOM_INT( compiled_regex ) ){
-			rcp->re = (struct real_pcre *) compiled_regex;
+			rcp->re = (real_pcre *) compiled_regex;
 		}
 		else {
-			rcp->re = (struct real_pcre *) (uintptr_t) DBL_PTR( compiled_regex )->dbl;
+			rcp->re = (real_pcre *) (uintptr_t) DBL_PTR( compiled_regex )->dbl;
 		}
 		x = MAKE_SEQ( regex );
 	}

@@ -10,6 +10,7 @@
 #define ix86 86 
 #define ix86_64 8664
 #include <stdint.h>
+#include <assert.h>
 
 #include "global.h"
 
@@ -110,7 +111,6 @@ typedef unsigned int uint128_t __attribute__((mode(TI)));
 
 #include "object.h"
 
-
 /* **** Important Note ****
   The offset of the 'ref' field in the 'struct d' and the 'struct s1' must
   always be the same. This offset is assumed to be the same by the RefDS() macro.
@@ -177,7 +177,7 @@ struct replace_block {
 #define SEQ_PTR(ob) ( (s1_ptr) (((uintptr_t)(ob)) << 3) )
 
 /* ref a double or a sequence (both need same 3 bit shift) */
-#define RefDS(a) ++(DBL_PTR(a)->ref)
+#define RefDS(a) {assert(DBL_PTR(a) != NULL); assert(&(DBL_PTR(a)->ref) != NULL); ++(DBL_PTR(a)->ref);}
 
 /* ref a general object */
 #define Ref(a) if (IS_DBL_OR_SEQUENCE(a)) { RefDS(a); }

@@ -7,9 +7,9 @@
 /*****************************************************************************/
 /**
  * There are two function body implementations for call_c() in be_call.c.
- * The first one uses inline assembler.  The second one is written in pure C.  
+ * The first one uses inline assembler.  The second one is written in pure C.
  * When porting, you may be able to use the pure C, as is.
- * However, sometimes if the coding convention used on a new architecture is 
+ * However, sometimes if the coding convention used on a new architecture is
  * not the standard ones below, you will need to do something special for it.
  *
  * C Calling Conventions (there are many #define synonyms for these):
@@ -1157,8 +1157,9 @@ object call_c(int func, object proc_ad, object arg_list)
 /* Call a C function in a DLL or shared library. 
    Alternatively, call a machine-code routine at a given address. */
 {
-	volatile uint64_t arg;  // !!!! magic var to push values on the stack
-	volatile int argsize;   // !!!! number of bytes to pop 
+	volatile uint64_t arg = 0;  // !!!! magic var to push values on the stack
+	volatile int argsize = 0;   // !!!! number of bytes to pop
+	(void) argsize;
 	
 	s1_ptr arg_list_ptr, arg_size_ptr;
 	object_ptr next_arg_ptr, next_size_ptr;

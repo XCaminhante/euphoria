@@ -1,0 +1,9 @@
+@node license-comment
+The Euphoria Programming Language System, version 4.2.0.
+
+The contents of this file are subject to the Euphoria's public license.
+The exact license terms are available at the /LICENSE and /LICENCES/LicenseRef-MyLicense.txt files.
+
+SPDX-FileCopyrightText: 2007-2026 by OpenEuphoria Group
+SPDX-FileCopyrightText: 1993-2006 Rapid Deployment Software (RDS)
+SPDX-License-Identifier: LicenseRef-MyLicense

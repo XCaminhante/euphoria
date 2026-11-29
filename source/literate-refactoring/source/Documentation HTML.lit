@@ -1,0 +1,25 @@
+@include "License.lit"
+@node html
+@doc
+@<html-prologue>
+@<html-body>
+@<html-epilogue>
+@node html-prologue
+@doc
+<!DOCTYPE html>
+<!--
+ ! @<license-comment>
+ !-->
+<html lang="en">
+<head><meta charset="utf8"/><meta name="viewport" content="width=device-width"/>
+<base href="@|html-base|"/>
+<link rel="canonical" href="index.html"/>
+<style type="text/css">@import "style.css";</style><title>@|html-title|</title>
+</head><body>
+@node html-body
+@doc
+<header><h1><a href="@|html-thispage|">@|html-title|</a></h1></header>
+@<html-content>
+@node html-epilogue
+@doc
+</body></html>

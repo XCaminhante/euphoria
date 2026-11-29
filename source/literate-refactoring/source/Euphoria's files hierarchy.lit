@@ -1,0 +1,100 @@
+@include "Documentation HTML.lit"
+@include "Documentation templates.lit"
+@inline html-base "file:./"
+
+@inline html-title "Euphoria project's files hierarchy"
+@inline html-thispage "project-hierarchy.html"
+@node html-content
+@doc
+<main>
+<div>
+@<html-aside-1>
+</div><section>
+<p>Your browser integrated search function can find and show you any term in this page.</p>
+<details><summary>.gitattributes</summary> Git metadata file. </details>
+<details><summary>.gitignore</summary> Git metadata file. </details>
+<details><summary>.hgeol</summary> Mercurial (why?) metadata file. </details>
+<details><summary>.hgignore</summary> Mercurial (why?) metadata file. </details>
+<details><summary>.project</summary> Eclipse IDE metadata file. </details>
+<details><summary>.devcontainer/</summary> I didn't grasp everything here, but I know is important.
+	<details class="nested"><summary>devcontainer.json</summary></details>
+	<details class="nested"><summary>Dockerfile.euphoria</summary></details>
+</details>
+<details><summary>.externalToolBuilders/</summary> Eclipse saves build receipts here.
+	<details class="nested"><summary>Build Euphoria.launch</summary> Runs "make" at /source/ </details>
+	<details class="nested"><summary>Build Euphoria's Literate Refactoring subproject.launch</summary> Runs "make" at /source/literate-refactoring/ </details>
+</details>
+<details><summary>.git/</summary> Git metadata directory. </details>
+<details><summary>.github/</summary> Github metadata directory.
+	<details class="nested"><summary>workflows/</summary> Github Actions settings. </details>
+	<details class="nested"><summary>FUNDING.yml</summary> Of great importance, sets up the OpenCollective funding link. </details>
+</details>
+<details><summary>.settings/</summary> Eclipse stores project metadata here. </details>
+<details><summary>.vscode/</summary> VSCode stores project metadata here. </details>
+<details><summary>bin/</summary> A set of Euphoria tools.
+	<details class="nested"><summary>edx.bat</summary> Runs edx.ex on Windows systems. </details>
+	<details class="nested"><summary>bench.ex</summary> Looks like a mini-benchmark tool. </details>
+	<details class="nested"><summary>bugreport.ex</summary> Simple tool that collects some variables for a bug report. </details>
+	<details class="nested"><summary>buildcpdb.ex</summary> This tool builds the codepage database. Not fully understood. </details>
+	<details class="nested"><summary>edx.ex</summary> RDS's Euphoria text editor. Not fully understood. </details>
+	<details class="nested"><summary>eucoverage.ex</summary> Tool that processes the coverage database. Not fully understood. </details>
+	<details class="nested"><summary>euloc.ex</summary> Euphoria-aware line counting tool. Not fully understood. </details>
+	<details class="nested"><summary>make31.ex</summary> This tool produces exw31.exe, a version of eui.exe that uses Windows GUI version 3.1 instead of 4.0. Not fully understood. </details>
+	<details class="nested"><summary>ecp.dat</summary> Binary structured data, seems to be the Codepage Database. Not fully understood. </details>
+</details>
+<details><summary>demo/</summary>
+	<details class="nested"><summary>bench/</summary></details>
+	<details class="nested"><summary>langwar/</summary></details>
+	<details class="nested"><summary>net/</summary></details>
+	<details class="nested"><summary>preproc/</summary></details>
+	<details class="nested"><summary>unix/</summary></details>
+	<details class="nested"><summary>win32/</summary></details>
+	<details class="nested"><summary>allsorts.ex</summary> Comparison of different sorting algorithms. At the moment they are:
+"bubble_sort", "simple_sort", "insertion_sort", "merge_sort", "quick_sort", "hybrid_sort", "great_sort", "shell_sort", "bucket_sort"
+</details>
+	<details class="nested"><summary>animal.ex</summary> Guess the Animal game. It learns as you play.
+It builds up a tree structure that tells it what question to ask, and which branch to follow in the tree depending on whether the answer is Yes or No.
+</details>
+	<details class="nested"><summary>ascii.ex</summary> Display ASCII / code page chart in 50 lines-per-screen mode. </details>
+	<details class="nested"><summary>buzz.ex</summary> Buzzword Generator. Try adding your own phrases! </details>
+	<details class="nested"><summary>callmach.ex</summary></details>
+	<details class="nested"><summary>color.ex</summary></details>
+	<details class="nested"><summary>csort.ex</summary></details>
+	<details class="nested"><summary>dep.exw</summary></details>
+	<details class="nested"><summary>dsearch.ex</summary></details>
+	<details class="nested"><summary>eprint.ex</summary></details>
+	<details class="nested"><summary>errmsg_en.txt</summary></details>
+	<details class="nested"><summary>eused.ex</summary></details>
+	<details class="nested"><summary>guru.ex</summary></details>
+	<details class="nested"><summary>hash.ex</summary></details>
+	<details class="nested"><summary>keycode_4_0.cfg</summary></details>
+	<details class="nested"><summary>key.ex</summary></details>
+	<details class="nested"><summary>loaddb.ex</summary></details>
+	<details class="nested"><summary>mydata.ex</summary></details>
+	<details class="nested"><summary>news.ex</summary></details>
+	<details class="nested"><summary>pipes.ex</summary></details>
+	<details class="nested"><summary>pipe_sub.ex</summary></details>
+	<details class="nested"><summary>queens.ex</summary></details>
+	<details class="nested"><summary>regexps.ex</summary></details>
+	<details class="nested"><summary>sanity.ex</summary></details>
+	<details class="nested"><summary>search.ex</summary></details>
+	<details class="nested"><summary>simple_debug.e</summary></details>
+	<details class="nested"><summary>tree.ex</summary></details>
+	<details class="nested"><summary>where.ex</summary></details>
+</details>
+<details><summary>docs/</summary></details>
+<details><summary>include/</summary></details>
+<details><summary>LICENCES/</summary> REUSE-compliant licenses directory. </details>
+<details><summary>packaging/</summary></details>
+<details><summary>source/</summary></details>
+<details><summary>tests/</summary></details>
+<details><summary>tutorial/</summary></details>
+<details><summary>file_id.diz</summary></details>
+<details><summary>LICENSE</summary> Euphoria's public license is based on the Zero-clause BSD license. It's a kind of public-domain-equivalent license, but it does not mean it's safe to remove the license while copying the code. In some jurisdictions, removing copyright-related information may constitute copyright infringement. Euphoria's license only request, but do not require, that you acknowledge OpenEuphoria, its contributors, and OpenEuphoria's website when distributing Euphoria. </details>
+<details><summary>makecfg.bat</summary></details>
+<details><summary>makecfg.sh</summary></details>
+<details><summary>README.md</summary> Self-explatanory. </details>
+</section>
+</main>
+@<html-organic-footer>
+@weave html "../doc/$(html-thispage)"

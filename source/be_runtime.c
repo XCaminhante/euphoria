@@ -9,7 +9,7 @@
 /******************/
 /* Included files */
 /******************/
-#define _SVID_SOURCE             /* See feature_test_macros(7) */
+#define _DEFAULT_SOURCE
 #define _LARGE_FILE_API
 #define _LARGEFILE64_SOURCE
 #include <stdint.h>
@@ -975,8 +975,7 @@ void Tail(s1_ptr s1, int start, object_ptr target)
 		while (TRUE) {
 			temp = *(++src);
 			*(++trg) = temp;
-     		if (temp == NOVALUE)
-       			break;
+			if (temp == NOVALUE) {break;}
 			Ref(temp);
 	 	}
 	 	ASSIGN_SEQ(target, s2);
@@ -1031,8 +1030,7 @@ object Remove_elements(int start, int stop, int in_place )
 			temp = *(++src);
 			*(++trg) = temp;
 			if (!IS_ATOM_INT(temp)) {
-		    	if (temp == NOVALUE)
-		      		break;
+				if (temp == NOVALUE) {break;}
 				RefDS(temp);
 			}
 		}
@@ -1044,8 +1042,7 @@ object Remove_elements(int start, int stop, int in_place )
 void AssignElement(object what, int place, object_ptr target)
 {
 	s1_ptr s1 = *assign_slice_seq;
-	if (UNIQUE(s1) && *target == (object)(*assign_slice_seq))
-		{DeRef(*(s1->base+place));}
+	if (UNIQUE(s1) && *target == (object)(*assign_slice_seq)) {DeRef(*(s1->base+place));}
 	else {
 		s1_ptr s2 = NewS1(s1->length);
 		int i;
@@ -1053,8 +1050,7 @@ void AssignElement(object what, int place, object_ptr target)
 		for (i=1;i<place;i++) {
 			temp = *(++src);
 			*(++trg) = temp;
-			if (!IS_ATOM_INT(temp))
-				RefDS(temp);
+			if (!IS_ATOM_INT(temp)) {RefDS(temp);}
 		}
 		*(++trg) = what;
 		src++;
@@ -1062,8 +1058,7 @@ void AssignElement(object what, int place, object_ptr target)
 			temp = *(++src);
 			*(++trg) = temp;
 			if (!IS_ATOM_INT(temp)) {
-		    	if (temp == NOVALUE)
-		      		break;
+				if (temp == NOVALUE) {break;}
 				RefDS(temp);
 			}
 		}
@@ -5314,10 +5309,10 @@ uintptr_t general_call_back(
 	object *code[4+9]; // place to put IL: max 9 args
 	object *save_tpc;
 #endif
-	struct symtab_entry call_back_sym;
+	struct symtab_entry call_back_sym = {0};
 	
-	if (gameover)
-		return (uintptr_t)0; // ignore messages after we decide to shutdown
+	// ignore messages after we decide to shutdown
+	if (gameover) {return (uintptr_t)0;}
 
 #ifdef ERUNTIME
 // translator call-back

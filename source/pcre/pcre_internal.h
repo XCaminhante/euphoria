@@ -408,7 +408,6 @@ else
 #endif   /* not HAVE_MEMMOVE */
 #endif   /* not VPCOMPAT */
 
-
 /* PCRE keeps offsets in its compiled code as 2-byte quantities (always stored
 in big-endian order) by default. These are used, for example, to link from the
 start of a subpattern to its alternatives and its end. The use of 2 bytes per
@@ -423,6 +422,8 @@ the config.h file, but can be overridden by using -D on the command line. This
 is automated on Unix systems via the "configure" command. */
 
 #if defined COMPILE_PCRE8
+
+#define LINK_SIZE 4
 
 #if LINK_SIZE == 2
 

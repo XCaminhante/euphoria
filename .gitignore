@@ -3,7 +3,6 @@ ecp.dat
 ex.err
 config.gnu
 config-*.gnu
-Makefile
 version.txt
 *.bak*
 *.swp
@@ -17,6 +16,7 @@ source/build
 source/build-*
 source/creole
 source/eudoc
+source/Makefile
 tests/return15
 tests/warnings_issued*.txt
 builds

@@ -207,8 +207,8 @@ typedef struct s1 *s1_ptr;
 #define SEQ_PTR(ob) ( (s1_ptr) (((uintptr_t)(ob)) << 3) )
 
 
-#define RefDS(a) ++(DBL_PTR(a)->ref)    
-#define RefDSn(a,n) (DBL_PTR(a)->ref += n)    
+#define RefDS(a) {assert(DBL_PTR(a) != NULL); assert(&(DBL_PTR(a)->ref) != NULL); ++(DBL_PTR(a)->ref);}
+#define RefDSn(a,n) (DBL_PTR(a)->ref += n)
 #define Ref(a) if (IS_DBL_OR_SEQUENCE(a)) { RefDS(a); }
 #define Refn(a,n) if (IS_DBL_OR_SEQUENCE(a)) { RefDSn(a,n); }
 

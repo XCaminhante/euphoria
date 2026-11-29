@@ -37,7 +37,7 @@
 /******************/
 /* Included files */
 /******************/
-#define _SVID_SOURCE
+#define _DEFAULT_SOURCE
 #include <stdint.h>
 #if defined(_WIN32) && INTPTR_MAX == INT64_MAX
 // MSVCRT doesn't handle long double output correctly
@@ -1573,24 +1573,24 @@ void analyze_switch()
 	int all_ints = 1;
 	int negative;
 	int offset;
-	object sym;
+	object sym = NOVALUE;
 	s1_ptr values = SEQ_PTR( *(object_ptr)tpc[2] ); // will get deallocated
 	s1_ptr jump   = SEQ_PTR( *(object_ptr)tpc[3] ); // will get deallocated
 	s1_ptr new_values = NewS1( values->length ); // may get deallocated
 	s1_ptr lookup;
 	int i;
-	object top;
-	object unique_jumps;
+	object top = NOVALUE;
+	object unique_jumps = NOVALUE;
 	s1_ptr unique_values;
-	object unique_values_obj;
-	object empty_sequence;
-	object check_map;
+	object unique_values_obj = NOVALUE;
+	object empty_sequence = NOVALUE;
+	object check_map = NOVALUE;
 #ifndef NDEBUG	
 	char debug_buffer[500];
-	size_t debug_space;
-	size_t debug_used;
+	size_t debug_space = 0;
+	size_t debug_used = 0;
 	char*debug_string=debug_buffer;
-	size_t initial_top_ref;
+	size_t initial_top_ref = 0;
 #endif	
 
 	unique_jumps = call_map_new();

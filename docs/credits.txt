@@ -44,3 +44,4 @@ For an up-to-date listing, see the [[https://openeuphoria.org/wiki/view/Euphoria
   * Dave Smith - Graphics
   * Kathy Smith
   * Randy Sugianto
+  * Eduardo Almeida
