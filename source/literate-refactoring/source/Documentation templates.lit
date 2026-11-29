@@ -3,9 +3,10 @@
 <aside>
 <summary>Literate refactoring subproject pages</summary>
 <a href="index.html">About</a>
-<a href="project-hierarchy.html">Euphoria's files hierarchy</a>
+<a href="project-hierarchy.html">Files hierarchy</a>
 </aside>
 @node html-organic-footer
+@doc
 <footer>
 <p>Not a single byte of these files came from a LLM. No LLM-based chatbots or agents or auto-complete functions or similar assistance software were consulted in the making of this work. This is a "certified organic" human-made software product.</p>
 </footer>

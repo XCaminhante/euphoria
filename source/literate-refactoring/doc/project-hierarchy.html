@@ -19,7 +19,7 @@
 <aside>
 <summary>Literate refactoring subproject pages</summary>
 <a href="index.html">About</a>
-<a href="project-hierarchy.html">Euphoria's files hierarchy</a>
+<a href="project-hierarchy.html">Files hierarchy</a>
 </aside>
 </div><section>
 <p>Your browser integrated search function can find and show you any term in this page.</p>
@@ -54,7 +54,7 @@
 	<details class="nested"><summary>make31.ex</summary> This tool produces exw31.exe, a version of eui.exe that uses Windows GUI version 3.1 instead of 4.0. Not fully understood. </details>
 	<details class="nested"><summary>ecp.dat</summary> Binary structured data, seems to be the Codepage Database. Not fully understood. </details>
 </details>
-<details><summary>demo/</summary>
+<details><summary>demo/</summary> Code examples
 	<details class="nested"><summary>bench/</summary></details>
 	<details class="nested"><summary>langwar/</summary></details>
 	<details class="nested"><summary>net/</summary></details>
@@ -62,11 +62,11 @@
 	<details class="nested"><summary>unix/</summary></details>
 	<details class="nested"><summary>win32/</summary></details>
 	<details class="nested"><summary>allsorts.ex</summary> Comparison of different sorting algorithms. At the moment they are:
-"bubble_sort", "simple_sort", "insertion_sort", "merge_sort", "quick_sort", "hybrid_sort", "great_sort", "shell_sort", "bucket_sort"
-</details>
+	"bubble_sort", "simple_sort", "insertion_sort", "merge_sort", "quick_sort", "hybrid_sort", "great_sort", "shell_sort", "bucket_sort"
+	</details>
 	<details class="nested"><summary>animal.ex</summary> Guess the Animal game. It learns as you play.
-It builds up a tree structure that tells it what question to ask, and which branch to follow in the tree depending on whether the answer is Yes or No.
-</details>
+	It builds up a tree structure that tells it what question to ask, and which branch to follow in the tree depending on whether the answer is Yes or No.
+	</details>
 	<details class="nested"><summary>ascii.ex</summary> Display ASCII / code page chart in 50 lines-per-screen mode. </details>
 	<details class="nested"><summary>buzz.ex</summary> Buzzword Generator. Try adding your own phrases! </details>
 	<details class="nested"><summary>callmach.ex</summary></details>
@@ -94,7 +94,57 @@ It builds up a tree structure that tells it what question to ask, and which bran
 	<details class="nested"><summary>tree.ex</summary></details>
 	<details class="nested"><summary>where.ex</summary></details>
 </details>
-<details><summary>docs/</summary></details>
+<details><summary>docs/</summary> Previous documentation, mostly written in creole syntax.
+	<details class="nested"><summary>html/</summary></details>
+	<details class="nested"><summary>images/</summary></details>
+	<details class="nested"><summary>man/</summary></details>
+	<details class="nested"><summary>release/</summary></details>
+	<details class="nested"><summary>bind.txt</summary> Creole page about how to use eushroud and eubind commands. </details>
+	<details class="nested"><summary>build_builtins.ex</summary> This script generates a creole file with the list of Euphoria's builtins. </details>
+	<details class="nested"><summary>build_keywords.ex</summary> This script generates a creole file with the list of Euphoria's keywords. </details>
+	<details class="nested"><summary>builtins.txt</summary> A creole page with a list of builtins, functions that don't require an include. </details>
+	<details class="nested"><summary>credits.txt</summary> A creole page listing past and present Euphoria's developers and contributors. </details>
+	<details class="nested"><summary>creole.opts</summary> Creole metadata. </details>
+	<details class="nested"><summary>database.txt</summary> A creole page about Euphoria's Database System. </details>
+	<details class="nested"><summary>debug.txt</summary> A creole page about debugging and profiling Euphoria programs. </details>
+	<details class="nested"><summary>dis.txt</summary> A creole page about eudis, an Euphoria .il dissassembler. </details>
+	<details class="nested"><summary>dynamic.txt</summary> A creole page about indirect routine calling in Euphoria at its present state. </details>
+	<details class="nested"><summary>e2c.txt</summary> A creole page about euc, Euphoria to C transpiler. </details>
+	<details class="nested"><summary>edx.txt</summary> A creole page about edx, Euphoria text editor. </details>
+	<details class="nested"><summary>eu.cfg</summary> Configuration file. </details>
+	<details class="nested"><summary>eudist.txt</summary> A creole page about eudist, an Euphoria program that simplifies distributing a program. </details>
+	<details class="nested"><summary>eudoc.txt</summary> A creole page about eudoc, a creole-syntax based tool that generates documentation from source-code comments. It's another literate programming tool. This documentation uses a more traditional and invasive approach to literate programming. </details>
+	<details class="nested"><summary>eutest.txt</summary> A creole page about eutest, a Euphoria-aware unit testing tool. </details>
+	<details class="nested"><summary>ewords.txt</summary> A big list of English words in all-capitals, one per line. Not fully understood. </details>
+	<details class="nested"><summary>installing.txt</summary> A creole page about installing Euphoria. Lots of information about installing it in Windows, not so much on other OSes. </details>
+	<details class="nested"><summary>internals.txt</summary> A creole page about Euphoria internals. It describes the general architecture of the interpreter and explain some low-level details. A good start. The Euphoria's literate refactoring subproject will improve upon this information. </details>
+	<details class="nested"><summary>keywords.txt</summary> A creole page with a list of keywords, reserved words in Euphoria. </details>
+	<details class="nested"><summary>licensing.txt</summary> A creole page explaining the general terms of the Euphoria's public license. There is a not clarified mention to additional 3rd-party legal restrictions when using euc (Euphoria to C transpiler). </details>
+	<details class="nested"><summary>manual.af</summary> A eudoc metadata file with the outline of Euphoria manual. It's the Euphoria Manual Assembly File. </details>
+	<details class="nested"><summary>mongoose.txt</summary> A creole page about the official Euphoria mascot, the mongoose, including an excerpt of The Jungle Book, by Rudyard Kipling. </details>
+	<details class="nested"><summary>offline-template.html</summary> HTML template for the HTML manual option. </details>
+	<details class="nested"><summary>pdf-template.html</summary> HTML template for the PDF manual option. </details>
+	<details class="nested"><summary>pdf.css</summary> CSS for the PDF manual option. </details>
+	<details class="nested"><summary>perform.txt</summary> A creole page with performance tips for Euphoria programs. </details>
+	<details class="nested"><summary>platform.txt</summary> A creole page about the Euphoria's current levels of support for OSes and issues. </details>
+	<details class="nested"><summary>preproc.txt</summary> A creole page about how to use the Euphoria preprocessor. </details>
+	<details class="nested"><summary>prototype.js</summary> Prototype JavaScript library, version 1.6.0.3. MIT-like licensed. </details>
+	<details class="nested"><summary>refman_2.txt</summary> A creole page with the entirety of the Refman manual. </details>
+	<details class="nested"><summary>scriptaculous.js</summary> Scriptaculous JavaScript library, version 1.8.2. 0BSD-like licensed. </details>
+	<details class="nested"><summary>sortcheck.ex</summary> A Euphoria script that checkes sorted lines input properties. (Why here instead of /bin/?) </details>
+	<details class="nested"><summary>spell.ex</summary> A Windows-minded Euphoria script that runs spellchk.ex over this directory files. </details>
+	<details class="nested"><summary>spellchk.ex</summary> A Windows-minded, English-only Euphoria spell checker script. </details>
+	<details class="nested"><summary>style.css</summary> CSS for the Euphoria HTML manual option. </details>
+	<details class="nested"><summary>syntax.txt</summary> A creole page about Euphoria formal syntax. </details>
+	<details class="nested"><summary>tasking.txt</summary> A creole page about multitasking in Euphoria. </details>
+	<details class="nested"><summary>template.html</summary> HTML template for the HTML manual option. </details>
+	<details class="nested"><summary>template.tex</summary> LaTeX template for the Euphoria's manual. </details>
+	<details class="nested"><summary>trouble.txt</summary> A creole page with a troubleshooting guide. </details>
+	<details class="nested"><summary>unsupported.txt</summary> A creole page explaining some experimental and unsupported features of Euphoria. </details>
+	<details class="nested"><summary>using_euphoria.txt</summary> A creole page presenting the Euphoria programming language with code snippets and advices. </details>
+	<details class="nested"><summary>welcome.txt</summary> A creole page introducing the Euphoria language. </details>
+	<details class="nested"><summary>whatsnew4_0.txt</summary> A creole page listing the main inovations from Euphoria version 3 to version 4. </details>
+</details>
 <details><summary>include/</summary></details>
 <details><summary>LICENCES/</summary> REUSE-compliant licenses directory. </details>
 <details><summary>packaging/</summary></details>
