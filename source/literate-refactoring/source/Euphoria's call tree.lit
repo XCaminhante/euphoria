@@ -1,0 +1,15 @@
+@include "Documentation HTML.lit"
+@include "Documentation templates.lit"
+@inline html-base "file:./"
+
+@inline html-title "Euphoria's source code reference and functions call tree"
+@inline html-thispage "sourcecode-call-tree.html"
+@node html-content
+@doc
+<main>
+<div>
+@<html-aside-1>
+</div><section>
+</section></main>
+@<html-organic-footer>
+@weave html "../doc/$(html-thispage)"

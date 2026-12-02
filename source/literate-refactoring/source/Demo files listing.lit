@@ -1,0 +1,41 @@
+@node html-files-demo
+<details><summary>demo/</summary> Code examples. Analysis is incomplete.
+<details class="nested"><summary>bench/</summary></details>
+<details class="nested"><summary>langwar/</summary></details>
+<details class="nested"><summary>net/</summary></details>
+<details class="nested"><summary>preproc/</summary></details>
+<details class="nested"><summary>unix/</summary></details>
+<details class="nested"><summary>win32/</summary></details>
+<details class="nested"><summary>allsorts.ex</summary> Comparison of different sorting algorithms. At the moment they are:
+"bubble_sort", "simple_sort", "insertion_sort", "merge_sort", "quick_sort", "hybrid_sort", "great_sort", "shell_sort", "bucket_sort"
+</details>
+<details class="nested"><summary>animal.ex</summary> Guess the Animal game. It learns as you play.
+It builds up a tree structure that tells it what question to ask, and which branch to follow in the tree depending on whether the answer is Yes or No.
+</details>
+<details class="nested"><summary>ascii.ex</summary> Display ASCII / code page chart in 50 lines-per-screen mode. </details>
+<details class="nested"><summary>buzz.ex</summary> Buzzword Generator. Try adding your own phrases! </details>
+<details class="nested"><summary>callmach.ex</summary></details>
+<details class="nested"><summary>color.ex</summary></details>
+<details class="nested"><summary>csort.ex</summary></details>
+<details class="nested"><summary>dep.exw</summary></details>
+<details class="nested"><summary>dsearch.ex</summary></details>
+<details class="nested"><summary>eprint.ex</summary></details>
+<details class="nested"><summary>errmsg_en.txt</summary></details>
+<details class="nested"><summary>eused.ex</summary></details>
+<details class="nested"><summary>guru.ex</summary></details>
+<details class="nested"><summary>hash.ex</summary></details>
+<details class="nested"><summary>keycode_4_0.cfg</summary></details>
+<details class="nested"><summary>key.ex</summary></details>
+<details class="nested"><summary>loaddb.ex</summary></details>
+<details class="nested"><summary>mydata.ex</summary></details>
+<details class="nested"><summary>news.ex</summary></details>
+<details class="nested"><summary>pipes.ex</summary></details>
+<details class="nested"><summary>pipe_sub.ex</summary></details>
+<details class="nested"><summary>queens.ex</summary></details>
+<details class="nested"><summary>regexps.ex</summary></details>
+<details class="nested"><summary>sanity.ex</summary></details>
+<details class="nested"><summary>search.ex</summary></details>
+<details class="nested"><summary>simple_debug.e</summary></details>
+<details class="nested"><summary>tree.ex</summary></details>
+<details class="nested"><summary>where.ex</summary></details>
+</details>

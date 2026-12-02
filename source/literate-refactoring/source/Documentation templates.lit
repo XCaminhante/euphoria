@@ -4,6 +4,7 @@
 <summary>Literate refactoring subproject pages</summary>
 <a href="index.html">About</a>
 <a href="project-hierarchy.html">Files hierarchy</a>
+<a href="sourcecode-call-tree.html">Functions call tree</a>
 </aside>
 @node html-organic-footer
 @doc
