@@ -17,10 +17,10 @@
 <p>In the reconnaissance phase.</p>
 <h2>Goals</h2>
 <p><ul>
-<li> Analyze and document every file in this repository, even if breafly. </li>
+<li> Analyze and document every file in this repository. </li>
 <li> Analyze and document every every line of code in this repository and explain what it is doing. </li>
 <li> Develop and establish a firm base for the continuous development of the Euphoria programming language using literate programming. </li>
-<li> Pave the way for the Ambrosia Project: a set of proposals for extending Euphoria for advanced systems and application programming, the envisioned Euphoria version 5. </li>
+<li> Pave the way for the <a title="Coming soon">Ambrosia Project</a>: a set of proposals for extending Euphoria for advanced systems and application programming, the envisioned Euphoria version 5. </li>
 </ul></p>
 </section>
 </main>
