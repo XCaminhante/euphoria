@@ -8,13 +8,20 @@
 <main>
 @<html-aside-1>
 <section>
-<h2>What is this about</h2>
-<p>This is a subproject to reorganize, study and refactor parts of Euphoria's source code with the help of literate programming. The goal is to create a complete and always up-to-date structured documentation. Literate programming follows two principles, <em>(1)</em> the documentation is the core work, source code is a subproduct, and <em>(2)</em> if is not documented, is not done.</p>
-<h2>Why</h2>
-<p>Because Euphoria is an aging, medium sized project, there is too much moving parts and, frankly, I'm lost. I'm struggling to even compile it. So I'll slice and document the code until I can understand every piece. I hope this effort will be of help to every other person wanting to deep-dive into the Euphoria's code.</p>
-<h2>How will this subproject proceed</h2>
-<p>The initial plan is to conduct a reconnaissance. Read every file and take notes. Read the available documentation and compare it with the implementation gradually. The next step is to deep dive into the code, extract snippets, identify their interactions with other parts of the code, and connect documentation and code more closely, focusing in fix problems and make Euphoria implementation more accessible and consistent. The last step, if everything goes well, is using all this acquired knowledge and control to make new developments following the literate programming rite.</p>
+<h2>What is this about?</h2>
+<p>This is a subproject to reorganize, study, refactor and document the entire Euphoria's repository with the help of literate programming. The objective is to create a complete and always up-to-date structured documentation that explains the made decisions and the final result. Literate programming follows two principles that make this subproject viable: <em>(1)</em> the documentation is the core work, source code is a subproduct, and <em>(2)</em> if is not documented, is not done.</p>
+<h2>How will this subproject proceed?</h2>
+<p>The initial plan is to conduct a reconnaissance. Read every file and take notes. Read the available documentation and compare it with the implementation gradually. The next step is to deep dive into the code, extract snippets, identify their interactions with other parts of the code, and connect documentation and code more closely, focusing in fix problems and make Euphoria implementation accessible and consistent. The last step, if everything goes well, is using all this acquired knowledge and control to make new developments following the literate programming rite.</p>
 <p>I also would like to learn more about the Euphoria history and document it, but by now my focus is in the source code.</p>
+<h2>Where are we right now?</h2>
+<p>In the reconnaissance phase.</p>
+<h2>Goals</h2>
+<p><ul>
+<li> Analyze and document every file in this repository, even if breafly. </li>
+<li> Analyze and document every every line of code in this repository and explain what it is doing. </li>
+<li> Develop and establish a firm base for the continuous development of the Euphoria programming language using literate programming. </li>
+<li> Pave the way for the Ambrosia Project: a set of proposals for extending Euphoria for advanced systems and application programming, the envisioned Euphoria version 5. </li>
+</ul></p>
 </section>
 </main>
 @<html-organic-footer>
