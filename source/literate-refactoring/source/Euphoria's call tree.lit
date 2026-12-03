@@ -4,11 +4,18 @@
 
 @inline html-title "Euphoria's source code reference and functions call tree"
 @inline html-thispage "sourcecode-call-tree.html"
+
 @node html-content
 @doc
 <main>
 <div>
 @<html-aside-1>
+<aside><summary>Standard user library</summary>
+</aside>
+<aside><summary>Interpreter internals</summary>
+</aside>
+<aside><summary>Compiler internals</summary>
+</aside>
 </div><section>
 </section></main>
 @<html-organic-footer>

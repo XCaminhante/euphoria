@@ -49,7 +49,7 @@
 @<html-files-docs>
 @<html-files-include>
 <details><summary>LICENCES/</summary> REUSE-compliant licenses directory.
-<details class="nested"><summary>LicenseRef-Euphoria.txt</summary> Euphoria's public license. It's a public-domain-equivalent license. </details>
+<details class="nested"><summary>LicenseRef-Euphoria.txt</summary> Euphoria's public license is based on the MIT No Attribution license. It's a public-domain-equivalent license, but it does not mean it's safe to remove the license while copying the code. In some jurisdictions, removing copyright-related information may constitute copyright infringement. Euphoria's license only requests, but do not requires, that you acknowledge OpenEuphoria, its contributors, and OpenEuphoria's website when distributing Euphoria. </details>
 </details>
 <details><summary>packaging/</summary>
 <details class="nested"><summary>archlinux/</summary></details>
@@ -64,7 +64,7 @@
 @<html-files-tests>
 <details><summary>tutorial/</summary></details>
 <details><summary>file_id.diz</summary> <a href="https://en.wikipedia.org/wiki/FILE_ID.DIZ">BBS-era package description.</a> </details>
-<details><summary>LICENSE</summary> Euphoria's public license is based on the Zero-clause BSD license. It's a public-domain-equivalent license, but it does not mean it's safe to remove the license while copying the code. In some jurisdictions, removing copyright-related information may constitute copyright infringement. Euphoria's license only requests, but do not requires, that you acknowledge OpenEuphoria, its contributors, and OpenEuphoria's website when distributing Euphoria. </details>
+<details><summary>LICENSE</summary> Euphoria's public license is based on the MIT No Attribution license. It's a public-domain-equivalent license, but it does not mean it's safe to remove the license while copying the code. In some jurisdictions, removing copyright-related information may constitute copyright infringement. Euphoria's license only requests, but do not requires, that you acknowledge OpenEuphoria, its contributors, and OpenEuphoria's website when distributing Euphoria. </details>
 <details><summary>makecfg.bat</summary></details>
 <details><summary>makecfg.sh</summary></details>
 <details><summary>README.md</summary> Self-explatanory. </details>
